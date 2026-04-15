@@ -1,0 +1,274 @@
+.payment-page {
+  background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+.payment-page h2 {
+  margin: 0 0 20px;
+  font-size: 1.5rem;
+  color: #1e293b;
+}
+
+.payment-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  padding: 20px;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.payment-option {
+  border: 2px solid #e0f2fe;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-option:hover {
+  border-color: #0ea5e9;
+  background: #f0f9ff;
+}
+
+.payment-option input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.payment-option label {
+  flex-grow: 1;
+  cursor: pointer;
+  margin: 0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.payment-option-icon {
+  font-size: 1.3rem;
+}
+
+.qr-section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #e0f2fe;
+}
+
+.show-qr-btn {
+  width: 100%;
+  background: #f1f5f9;
+  color: #1e293b;
+  border: 2px solid #e0f2fe;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 12px;
+}
+
+.show-qr-btn:hover {
+  background: #e0f2fe;
+  border-color: #0ea5e9;
+}
+
+.qr-display {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border: 2px solid #0ea5e9;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+.qr-display img {
+  width: 240px;
+  height: 240px;
+  border-radius: 12px;
+  background: white;
+  padding: 8px;
+  box-shadow: 0 12px 28px rgba(14, 165, 233, 0.2);
+}
+
+.qr-instruction {
+  margin-top: 12px;
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.confirm-btn {
+  width: 100%;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(16, 185, 129, 0.3);
+}
+
+.security-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+  color:blue;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .payment-page h2 {
+    font-size: 1.3rem;
+    margin: 0 0 16px;
+  }
+
+  .payment-container {
+    padding: 16px;
+  }
+
+  .payment-methods {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .payment-option {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .payment-option label {
+    font-size: 0.95rem;
+    gap: 6px;
+  }
+
+  .payment-option-icon {
+    font-size: 1.2rem;
+  }
+
+  .qr-section {
+    margin-top: 16px;
+    padding-top: 16px;
+  }
+
+  .show-qr-btn {
+    padding: 10px;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+  }
+
+  .qr-display {
+    padding: 16px;
+  }
+
+  .qr-display img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .qr-instruction {
+    font-size: 0.85rem;
+  }
+
+  .confirm-btn {
+    padding: 12px;
+    font-size: 1rem;
+    margin-top: 16px;
+  }
+
+  .security-badge {
+    font-size: 0.8rem;
+    gap: 4px;
+    margin-top: 10px;
+  }
+}
+
+/* Tablet responsiveness */
+@media (max-width: 768px) and (min-width: 481px) {
+  .payment-page h2 {
+    font-size: 1.4rem;
+  }
+
+  .qr-display img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .confirm-btn {
+    font-size: 1.02rem;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 360px) {
+  .payment-page h2 {
+    font-size: 1.2rem;
+    margin: 0 0 14px;
+  }
+
+  .payment-container {
+    padding: 12px;
+  }
+
+  .payment-option {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .payment-option label {
+    font-size: 0.9rem;
+  }
+
+  .payment-option-icon {
+    font-size: 1.1rem;
+  }
+
+  .show-qr-btn {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .qr-display {
+    padding: 14px;
+  }
+
+  .qr-display img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .qr-instruction {
+    font-size: 0.8rem;
+  }
+
+  .confirm-btn {
+    padding: 10px;
+    font-size: 0.95rem;
+    margin-top: 14px;
+  }
+
+  .security-badge {
+    font-size: 0.75rem;
+    margin-top: 8px;
+  }
+}
